@@ -1,0 +1,2 @@
+url=http://user:pass@[::1]:8080/a/./b/../c.png?q=1
+/abs/path

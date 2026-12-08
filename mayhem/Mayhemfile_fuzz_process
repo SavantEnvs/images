@@ -1,0 +1,11 @@
+project: savantenvs/images
+target: fuzz_process
+
+cmds:
+  - cmd: /mayhem/fuzz_process
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_process/testsuite

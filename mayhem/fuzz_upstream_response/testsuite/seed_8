@@ -1,0 +1,4 @@
+HTTP/1.1 303 See Other
+Location: //xn--bcher-kva.example/c.gif
+Set-Cookie: a=b
+
